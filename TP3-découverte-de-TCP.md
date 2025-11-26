@@ -104,3 +104,10 @@ Voici les 3 catégories officielles définies par l’IANA :
 
 🟢 **Le port source 36116** appartient en pratique à la plage *éphémère* utilisée par le système pour les connexions sortantes.
 
+
+### 4. Que représente le numéro de séquence ?
+
+
+## 4 Le payload TCP 
+
+
