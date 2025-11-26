@@ -1,6 +1,6 @@
 # TP2 : Découverte de Wireshark
 
-## 🔰 Situation initiale
+## 1 set-up de base
 
 <img width="1838" height="972" alt="image" src="https://github.com/user-attachments/assets/68eadd67-30a1-45be-867a-d9530376c0ae" />
 
@@ -15,7 +15,7 @@ Il ne propose que des **sources de capture distantes** (SSH, UDP listener, cisco
 👉 **Conclusion :** Wireshark n’a pas les permissions nécessaires pour accéder aux interfaces réseau de la machine.
 
 
-## 🎯 Pourquoi Wireshark ne peut pas capturer par défaut sous Linux ?
+### 🎯 Pourquoi Wireshark ne peut pas capturer par défaut sous Linux ?
 
 Sur Linux, la capture réseau est une opération **sensible**, car elle permet de :
 
@@ -34,7 +34,7 @@ Donner les droits de capture **uniquement à `dumpcap`**, et non à Wireshark co
 
 ---
 
-## 🔐 Pourquoi avons-nous utilisé la ligne de commande ?
+### 🔐 Pourquoi avons-nous utilisé la ligne de commande ?
 
 ### ✔️ 1. Autoriser Wireshark à capturer sans être root
 
@@ -67,4 +67,41 @@ et ... Tada !!!
 <img width="1514" height="431" alt="image" src="https://github.com/user-attachments/assets/05f87926-acd5-4b3f-ac9c-467e2d0c7adc" />
 
 vous devriez voir les interfaces de votre carte réseau !
+
+---
+
+## 3. Découverte de Wireshark 
+
+<img width="740" height="46" alt="image" src="https://github.com/user-attachments/assets/4296a28f-cae2-4d0a-ba14-59f1bb474c6b" />
+
+## 🔍 Interfaces disponibles dans Wireshark et leur signification
+
+Lorsque j’ouvre Wireshark sur ma machine Linux, les interfaces réseau suivantes apparaissent :
+
+### 1️⃣ `wlp1s0`
+- **Type :** Interface Wi-Fi  
+- **Rôle :** C’est la carte réseau principale utilisée pour se connecter au réseau local et à Internet.
+
+### 2️⃣ `lo` (loopback)
+- **Type :** Interface virtuelle interne  
+- **Rôle :** Permet à la machine de communiquer avec elle-même (adresse 127.0.0.1).
+
+### 3️⃣ `docker0`
+- **Type :** Bridge réseau Docker  
+- **Rôle :** Interface virtuelle créée par Docker pour permettre la communication entre l’hôte et les conteneurs.
+
+
+### 4️⃣ `virbr0`
+- **Type :** Bridge de virtualisation  
+- **Rôle :** Interface créée par libvirt/KVM pour gérer les connexions réseau des machines virtuelles.
+
+### 🧾 Résumé des interfaces
+
+| Interface | Type | Rôle |
+|----------|------|------|
+| **wlp1s0** | Wi-Fi | Accès réseau principal (LAN/Internet) |
+| **lo** | Loopback | Communication interne de la machine |
+| **docker0** | Bridge Docker | Réseau des conteneurs Docker |
+| **virbr0** | Bridge virtuel | Réseau utilisé par des VMs (libvirt/KVM) |
+
 
