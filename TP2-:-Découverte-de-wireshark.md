@@ -104,6 +104,7 @@ Lorsque j’ouvre Wireshark sur ma machine Linux, les interfaces réseau suivant
 | **docker0** | Bridge Docker | Réseau des conteneurs Docker |
 | **virbr0** | Bridge virtuel | Réseau utilisé par des VMs (libvirt/KVM) |
 
+------
 
 <img width="740" height="92" alt="image" src="https://github.com/user-attachments/assets/d0ff59a4-6680-40d1-9fdc-92f12ee83d57" />
 
@@ -169,7 +170,26 @@ la colonne de gauche : offset
 Chaque ligne représente **16 octets**.  
 L’offset indique donc **où l’on se trouve dans la trame**, en comptant en base 16.
 
-les octets du paquets
+### 📦 2. Colonne centrale : Octets du paquet
 
-La zone hexadécimale correspond au paquet complet tel qu'il circule sur le réseau.
-Elle contient tous les champs des différentes couches
+La colonne centrale affiche la trame en **hexadécimal**.  
+C’est le **paquet complet**, tel qu'il circule réellement sur le réseau.
+
+Elle contient les champs de toutes les couches du modèle réseau :
+
+- Ethernet (MAC source/destination)
+- IPv4 ou IPv6
+- TCP ou UDP
+- Protocole applicatif (DNS, HTTP, TLS…)
+- Éventuelles données utiles
+
+Wireshark utilise ces octets pour reconstruire les protocoles visibles dans la Zone 2.
+
+### 🔤 3. Colonne de droite : Interprétation ASCII
+
+La colonne de droite montre une version lisible des octets du paquet :
+
+- Si l’octet correspond à un caractère ASCII imprimable (lettre, chiffre, symbole), il s’affiche tel quel.
+- Si l’octet n’est pas imprimable, Wireshark affiche un **point (`.`)**.
+
+Pour les paquets TCP de contrôle (ACK, SYN…), il est normal que cette colonne ne contienne presque que des points, car il n’y a pas de données applicatives.
