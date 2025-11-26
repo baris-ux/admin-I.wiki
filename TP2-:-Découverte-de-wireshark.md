@@ -255,3 +255,6 @@ Oui nous avons du traffic ipv6
 rendez-vous sur votre shell et lancer un ping vers google (8.8.8.8), de la commencer a capturer du traffic puis arreter et faite un ctrl + c pour arreter le ping vers google et de la dans wireshark faîtes
 
 ==> icmp.type == 8
+
+
+#6. Mise en pratique 
