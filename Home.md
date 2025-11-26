@@ -1,1 +1,2 @@
-Welcome to the admin-I wiki!
+# hello
+Bonjour à toi jeune étudiant, tu te trouve ici dans le temple de la connaissance. Non en vrai je déconne ici tu trouvera tout les tp que j'ai réalisé en admin I pratique cela te sera utile si tu bloque ou si tu a du mal et que tu bloque sur un exo
