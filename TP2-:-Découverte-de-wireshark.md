@@ -125,15 +125,51 @@ Voici la signification des colonnes :
 
 ### 🟦 Zone 2 : Détails de la trame
 
-Cette zone affiche la structure interne du paquet, découpée selon les couches du modèle OSI.  
-Chaque ligne représente une couche différente :
+Cette zone affiche la structure interne du paquet, découpée selon les différentes couches du modèle OSI réellement utilisées.  
+Chaque ligne correspond à une couche protocolaire :
 
-- **Frame** : Informations générales sur la trame capturée (taille, horodatage, interface de capture, etc.).  
-- **Ethernet II** : Couche 2 — contient l’adresse MAC source et l’adresse MAC destination.  
-- **Internet Protocol (IPv4 ou IPv6)** : Couche 3 — contient l’adresse IP source et l’adresse IP destination.  
-- **User Datagram Protocol (UDP)** ou **Transmission Control Protocol (TCP)** : Couche 4 — ports source et destination utilisés.  
-- **Multicast Domain Name System (mDNS)** ou **DNS** : Couche 7 — contenu du protocole applicatif (par exemple une requête DNS, HTTP, etc.).
+- **Frame** : Informations générales sur la trame capturée (taille, horodatage, interface utilisée…).  
+- **Ethernet II** : Couche 2 (Liaison) — contient l’adresse MAC source et l’adresse MAC destination.  
+- **Internet Protocol (IPv4 ou IPv6)** : Couche 3 (Réseau) — contient l’adresse IP source et l’adresse IP destination.  
+- **User Datagram Protocol (UDP)** ou **Transmission Control Protocol (TCP)** : Couche 4 (Transport) — ports source et destination.  
+- **DNS / mDNS / HTTP / etc.** : Couche 7 (Application) — contenu applicatif (ex : requête DNS, message HTTP…).
 
-En cliquant sur chaque ligne, Wireshark affiche le détail de tous les champs de la couche correspondante.
+En cliquant sur chaque ligne, Wireshark affiche les champs détaillés et leur valeur.
 
+⚠️ **Important :**  
+La zone 2 n’affiche pas toutes les couches théoriques du modèle OSI.  
+Elle n’affiche **que les couches réellement présentes dans la trame capturée**.  
+Ainsi, on voit généralement les couches :
 
+- Ethernet (liaison)  
+- IP (réseau)  
+- TCP/UDP (transport)  
+- un protocole applicatif (DNS, HTTP…)  
+
+Les couches **Session** et **Présentation** (OSI couches 5 et 6) n’apparaissent pas, car elles ne correspondent à aucun protocole réseau distinct dans les communications réelles.
+
+### 🟪 Zone 3 : Contenu brut de la trame (Hexadécimal)
+
+La dernière zone de Wireshark affiche la trame exactement telle qu’elle circule sur le réseau.  
+Elle est divisée en trois parties :
+
+- **Offset (à gauche)** : position de l’octet dans la trame.
+- **Octets en hexadécimal (au centre)** : représentation brute du paquet (MAC, IP, TCP…).
+- **Interprétation ASCII (à droite)** : version lisible des données, lorsque les caractères sont imprimables.
+
+Cette zone permet une analyse très fine et byte-par-byte du paquet, utile pour le débogage ou l’analyse sécurité.
+
+la colonne de gauche : offset
+
+0000 (octets de 0 à 15)<br>
+0010 (octets de 16 à 31)<br>
+0020 (octets de 32 à 47)<br>
+0030 (octets de 48 à 63)
+
+Chaque ligne représente **16 octets**.  
+L’offset indique donc **où l’on se trouve dans la trame**, en comptant en base 16.
+
+les octets du paquets
+
+La zone hexadécimale correspond au paquet complet tel qu'il circule sur le réseau.
+Elle contient tous les champs des différentes couches
