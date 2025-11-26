@@ -220,8 +220,38 @@ les mac address sont trouvable ici :
 
 <img width="592" height="47" alt="image" src="https://github.com/user-attachments/assets/afd52753-baaa-4475-a623-51cc9b690280" />
 
-pour afficher touts les paquets ARP ==>
-<img width="983" height="227" alt="image" src="https://github.com/user-attachments/assets/45c5da3c-5c4e-4ce9-bf93-4eb034344b3d" />
+pour afficher touts les paquets ARP 
 
-pour afficher tous les paquets ip (ipv4 et ipv6) attention si on fait juste ip cela montre les paquets ipv4 uniquement ==>
-<img width="983" height="227" alt="image" src="https://github.com/user-attachments/assets/4072aa67-29fc-492c-9a4b-aad65f23f4cb" />
+==> ARP
+
+pour afficher tous les paquets ip (ipv4 et ipv6) attention si on fait juste ip cela montre les paquets ipv4 uniquement 
+
+==> ip or ipv6
+
+<img width="388" height="39" alt="image" src="https://github.com/user-attachments/assets/63b97a47-4c8f-4947-b480-2249e322db83" />
+
+Oui nous avons du traffic ipv6
+
+==> ipv6
+
+<img width="735" height="64" alt="image" src="https://github.com/user-attachments/assets/06d86128-fe29-4acb-965a-6064eb578578" />
+
+==> ip and not tcp
+
+<img width="569" height="40" alt="image" src="https://github.com/user-attachments/assets/36cd32fc-bbe5-404c-993a-12c37952505f" />
+
+==> dns and udp
+
+<img width="722" height="48" alt="image" src="https://github.com/user-attachments/assets/a0a41b09-3d78-4ae8-b06a-5f18dd19ab68" />
+
+==> ip.src == 10.4.205.41
+
+<img width="631" height="40" alt="image" src="https://github.com/user-attachments/assets/87f19fab-2371-4e7e-b7c7-73419036ddc7" />
+
+==> tcp.dstport == 80
+
+<img width="686" height="38" alt="image" src="https://github.com/user-attachments/assets/269c1e78-43f2-433c-be97-554c681263e1" />
+
+rendez-vous sur votre shell et lancer un ping vers google (8.8.8.8), de la commencer a capturer du traffic puis arreter et faite un ctrl + c pour arreter le ping vers google et de la dans wireshark faîtes
+
+==> icmp.type == 8
