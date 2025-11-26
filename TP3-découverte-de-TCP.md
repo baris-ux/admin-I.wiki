@@ -111,7 +111,10 @@ Voici les 3 catégories officielles définies par l’IANA :
 ## 4 Le payload TCP 
 ### Sélectionnez quelques trames contenant du TCP, et pour chacune, faites les relevés ci-dessous, et voyez si vous pouvez tirer des conclusions :   
 
+<img width="1818" height="439" alt="image" src="https://github.com/user-attachments/assets/4e5d22b3-a330-4705-9fb5-5e93ecfad11c" />
+
 ***
 ### La taille du payload TCP
+
 ### La taille de l’en-tête TCP
 ### La taille du segment TCP.  
