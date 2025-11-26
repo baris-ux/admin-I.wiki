@@ -193,3 +193,22 @@ La colonne de droite montre une version lisible des octets du paquet :
 - Si l’octet n’est pas imprimable, Wireshark affiche un **point (`.`)**.
 
 Pour les paquets TCP de contrôle (ACK, SYN…), il est normal que cette colonne ne contienne presque que des points, car il n’y a pas de données applicatives.
+
+------------------------------------
+
+<img width="756" height="61" alt="image" src="https://github.com/user-attachments/assets/71364f3a-9013-41f2-8d32-38c675524ecd" /> 
+
+Prenom cette trame par exemple : 
+
+<img width="1763" height="55" alt="image" src="https://github.com/user-attachments/assets/fb78fe7c-b14f-49d6-8040-47a7453a0d4e" /> 
+
+- l'ip source est le 10.4.195.181, 
+- l'ip destination est 224.0.0.251 
+- la mac address source est 4e:0c:a5:e3:fc:9e 
+- et la mac address de destination est : 01:00:5e:00:00:fb
+
+les mac address sont trouvable ici : 
+
+<img width="828" height="232" alt="image" src="https://github.com/user-attachments/assets/7f8f6219-cf7e-408e-8e9d-cb0a8988516c" />
+
+# 4. Menus et options de Wireshark 
