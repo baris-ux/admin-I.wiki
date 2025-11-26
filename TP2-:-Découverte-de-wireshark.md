@@ -105,3 +105,35 @@ Lorsque j’ouvre Wireshark sur ma machine Linux, les interfaces réseau suivant
 | **virbr0** | Bridge virtuel | Réseau utilisé par des VMs (libvirt/KVM) |
 
 
+<img width="740" height="92" alt="image" src="https://github.com/user-attachments/assets/d0ff59a4-6680-40d1-9fdc-92f12ee83d57" />
+
+### 🟦 Zone 1 : Liste des trames Wireshark
+
+La première zone de Wireshark affiche toutes les trames capturées, sous forme d’une liste.  
+Chaque ligne correspond à un paquet réseau.
+
+Voici la signification des colonnes :
+
+- **No.** : Numéro de la trame dans l’ordre où elle a été capturée.
+- **Time** : Temps écoulé depuis le début de la capture au moment où la trame a été reçue.
+- **Source** : Adresse IP ou MAC de l’émetteur du paquet.
+- **Destination** : Adresse IP ou MAC du destinataire du paquet.
+- **Protocol** : Protocole utilisé (ex : ARP, IP, TCP, UDP, DNS…).
+- **Length** : Taille du paquet en octets.
+- **Info** : Résumé rapide du contenu de la trame (ports TCP, requête DNS, etc.).
+
+
+### 🟦 Zone 2 : Détails de la trame
+
+Cette zone affiche la structure interne du paquet, découpée selon les couches du modèle OSI.  
+Chaque ligne représente une couche différente :
+
+- **Frame** : Informations générales sur la trame capturée (taille, horodatage, interface de capture, etc.).  
+- **Ethernet II** : Couche 2 — contient l’adresse MAC source et l’adresse MAC destination.  
+- **Internet Protocol (IPv4 ou IPv6)** : Couche 3 — contient l’adresse IP source et l’adresse IP destination.  
+- **User Datagram Protocol (UDP)** ou **Transmission Control Protocol (TCP)** : Couche 4 — ports source et destination utilisés.  
+- **Multicast Domain Name System (mDNS)** ou **DNS** : Couche 7 — contenu du protocole applicatif (par exemple une requête DNS, HTTP, etc.).
+
+En cliquant sur chaque ligne, Wireshark affiche le détail de tous les champs de la couche correspondante.
+
+
