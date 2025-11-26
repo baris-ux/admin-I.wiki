@@ -64,3 +64,16 @@ Exemples tirés de la capture Wireshark :
 *(À compléter pour chaque champ.)*
 
 ---
+
+## 3. Questions sur l’en-tête TCP 
+
+1. Quelle est la longueur de l’en-tête TCP?  Cette taille peut-elle varier?
+
+- la longueur minimum est de 20 bytes et de 60 bytes maximum
+
+<img width="739" height="109" alt="image" src="https://github.com/user-attachments/assets/96315264-535f-4eb2-a7a3-a3ce97d4f90d" />
+
+- Certains numéros de ports utilisés ont-il un usage particulier?
+
+
+
