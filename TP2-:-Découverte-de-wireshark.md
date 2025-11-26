@@ -212,3 +212,16 @@ les mac address sont trouvable ici :
 <img width="828" height="232" alt="image" src="https://github.com/user-attachments/assets/7f8f6219-cf7e-408e-8e9d-cb0a8988516c" />
 
 # 4. Menus et options de Wireshark 
+
+<img width="736" height="211" alt="image" src="https://github.com/user-attachments/assets/ba8cb9c7-a486-42c9-9443-b95a845dfa0f" />
+
+
+# 5. Filtres 
+
+<img width="592" height="47" alt="image" src="https://github.com/user-attachments/assets/afd52753-baaa-4475-a623-51cc9b690280" />
+
+pour afficher touts les paquets ARP ==>
+<img width="983" height="227" alt="image" src="https://github.com/user-attachments/assets/45c5da3c-5c4e-4ce9-bf93-4eb034344b3d" />
+
+pour afficher tous les paquets ip (ipv4 et ipv6) attention si on fait juste ip cela montre les paquets ipv4 uniquement ==>
+<img width="983" height="227" alt="image" src="https://github.com/user-attachments/assets/4072aa67-29fc-492c-9a4b-aad65f23f4cb" />
