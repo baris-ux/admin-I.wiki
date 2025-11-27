@@ -258,3 +258,4 @@ rendez-vous sur votre shell et lancer un ping vers google (8.8.8.8), de la comme
 
 
 #6. Mise en pratique 
+
