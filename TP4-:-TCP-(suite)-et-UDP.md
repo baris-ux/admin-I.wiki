@@ -53,13 +53,37 @@ Les trames d’établissement de la connexion (3-way handshake) sont :
 
 ---
 
-### Toujours pour la même connexion TCP, affichez les numéros de séquence et numéros d’ACK en tant que colonne.  Pour cela, dans la fenêtre détaillant le contenu de la trame sélectionnée, cliquez sur le champ souhaité et choisissez “Apply as column”.
+### 3 Toujours pour la même connexion TCP, affichez les numéros de séquence et numéros d’ACK en tant que colonne.  Pour cela, dans la fenêtre détaillant le contenu de la trame sélectionnée, cliquez sur le champ souhaité et choisissez “Apply as column”.
 
 <img width="699" height="756" alt="image" src="https://github.com/user-attachments/assets/3a80f43f-ccc4-4703-a60b-ba187fe72f8e" />
 
 <img width="699" height="756" alt="Capture d’écran du 2025-12-03 17-09-04" src="https://github.com/user-attachments/assets/7f3a4422-d7b5-4572-b6ad-cb8793147b9a" />
 
-* Quels sont les numéros de séquence utilisés dans la direction client=> serveur?  Combien de données par segment?  A quoi correspondent ces données? 
+#### Quels sont les numéros de séquence utilisés dans la direction client=> serveur?  Combien de données par segment?  A quoi correspondent ces données? 
+
+Prenons cette trame comme exemple :
+
+<img width="1797" height="35" alt="image" src="https://github.com/user-attachments/assets/cad6b905-ba38-4791-8f5e-b85c88a2d96e" />
+
+#### 🔹 Comment savoir qu’il s’agit d’une trame client ⇒ serveur ?
+
+Plusieurs indices permettent de l’identifier :
+
+- **Source : 192.168.1.2** → une adresse IP privée, typique d’un poste client.  
+- **Destination : 174.143.213.184** → une adresse IP publique, typique d’un serveur web.
+- **Ports : 54841 → 80**  
+  - 54841 est un **port éphémère**, utilisé par le client.  
+  - 80 est le **port HTTP**, utilisé par le serveur.
+
+Ainsi, cette trame est bien un segment **client ⇒ serveur**.
+
+#### 🔹 Combien de données ce segment transporte ?
+
+On peut le voir dans la partie droite :
+
+Len = 0
+
+Cela indique que **le segment ne contient aucune donnée** (seulement des en-têtes TCP, ici un ACK).
 
 * Même question dans le sens serveur => client
 
