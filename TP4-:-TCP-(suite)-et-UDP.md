@@ -77,13 +77,22 @@ Plusieurs indices permettent de l’identifier :
 
 Ainsi, cette trame est bien un segment **client ⇒ serveur**.
 
+#### 🔹 Quels sont les numéros de séquence ?
+Wireshark affiche :
+
+```bash
+Seq = 0 Len = 0
+```
+
+C’est normal : il s’agit d’un **SYN**, qui ne transporte aucune donnée.
+
 #### 🔹 Combien de données ce segment transporte ?
 
 On peut le voir dans la partie droite :
 
 Len = 0
 
-Cela indique que **le segment ne contient aucune donnée** (seulement des en-têtes TCP, ici un ACK).
+Ce segment ne contient **aucune donnée** : il s’agit uniquement du SYN d’ouverture.
 
 #### Même question dans le sens serveur => client
 
