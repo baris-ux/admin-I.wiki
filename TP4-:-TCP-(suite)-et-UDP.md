@@ -85,6 +85,6 @@ Len = 0
 
 Cela indique que **le segment ne contient aucune donnée** (seulement des en-têtes TCP, ici un ACK).
 
-* Même question dans le sens serveur => client
+#### Même question dans le sens serveur => client
 
-* Quand les segments ACK sont-ils envoyés?  Discutez les différents cas de figure.   
+#### Quand les segments ACK sont-ils envoyés?  Discutez les différents cas de figure.   
