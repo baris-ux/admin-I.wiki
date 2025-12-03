@@ -81,7 +81,7 @@ Ainsi, cette trame est bien un segment **client ⇒ serveur**.
 Wireshark affiche :
 
 ```bash
-Seq = 0 Len = 0
+Seq = 0
 ```
 
 C’est normal : il s’agit d’un **SYN**, qui ne transporte aucune donnée.
@@ -90,7 +90,9 @@ C’est normal : il s’agit d’un **SYN**, qui ne transporte aucune donnée.
 
 On peut le voir dans la partie droite :
 
+```bash
 Len = 0
+```
 
 Ce segment ne contient **aucune donnée** : il s’agit uniquement du SYN d’ouverture.
 
