@@ -40,8 +40,8 @@ Exemples tirés de la capture Wireshark :
 
 ### 4. Faites une hypothèse sur son usage
 
-- *Hypothèse (fausse) :*  
-  Le port source sert à indiquer le port réseau de la machine qui a envoyé l'information, tandis que le port destination est le port par lequel l'information va passer pour atteindre la machine à qui le message est destiné.
+- *Hypothèse :*  
+  Le port source sert à indiquer le port réseau de la machine qui a envoyé l'information, tandis que le port destination est le port par lequel l'information va passer pour atteindre la machine à qui le message est destiné (spoiler je me suis complètement trompé)
 
 ---
 
