@@ -61,9 +61,9 @@ Les trames d’établissement de la connexion (3-way handshake) sont :
 
 #### Quels sont les numéros de séquence utilisés dans la direction client=> serveur?  Combien de données par segment?  A quoi correspondent ces données? 
 
-Prenons cette trame comme exemple :
+Prenons la trame 1 comme indiqué dans la consigne:
 
-<img width="1797" height="35" alt="image" src="https://github.com/user-attachments/assets/cad6b905-ba38-4791-8f5e-b85c88a2d96e" />
+<img width="1797" height="33" alt="image" src="https://github.com/user-attachments/assets/bb0f55f4-f72b-418e-aa99-e32f078a064f" />
 
 #### 🔹 Comment savoir qu’il s’agit d’une trame client ⇒ serveur ?
 
