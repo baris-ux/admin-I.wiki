@@ -99,3 +99,29 @@ Ce segment ne contient **aucune donnée** : il s’agit uniquement du SYN d’ou
 #### Même question dans le sens serveur => client
 
 #### Quand les segments ACK sont-ils envoyés?  Discutez les différents cas de figure.   
+
+
+### 4 Toujours pour la même connexion TCP, comment évolue la taille de fenêtre, dans le client vers serveur?  Et dans le sens serveur vers client?  Utilisez pour cela le menu Statistics => TCP stream graphs => Window Scaling. Qu’est ce qui déclenche ces variations?
+
+### 5 Comment se termine cette connexion TCP?  Donnez le numéro de la/les trames impliquée(s).  
+
+écrivez ceci dans le filtre
+
+```bash
+tcp.flags.fin == 1
+```
+<img width="1815" height="53" alt="image" src="https://github.com/user-attachments/assets/780ab05c-4496-41cf-8ed7-2f4cd0fa3eea" />
+
+TCP se ferme en quatre étapes car chaque sens de communication doit être fermé séparément :
+
+1. FIN envoyé par client 
+2. ACK en réponse 
+3. FIN envoyé par le serveur
+4. ACK final
+
+On observe donc normalement deux FIN et deux ACK dans la trace. dans l'image ci-dessus on ne voit que deux trames et non 4 car on a filtré pour ne recevoir que les FIN
+
+les numéro des trames impliqué sont 38 et 39
+
+
+
