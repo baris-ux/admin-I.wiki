@@ -69,4 +69,9 @@ CustomLog /var/log/apache2/access.log combined
 LogLevel debug
 ```
 
+### 2.4. Syntaxe des fichiers de configuration
 
+```bash
+root@www:/# apache2ctl configtest
+Syntax OK
+```
