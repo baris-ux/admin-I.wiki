@@ -95,5 +95,9 @@ si vous voyer d'autre service apache2 tourner vous devez les arrêter les servic
 ```bash
 kill numéro_service
 ```
+Verfier qu'apache tourne sur le port 80 avec cette commande 
 
-
+```bash
+root@www:/# netstat -nltpu | grep apache
+tcp6       0      0 :::80                   :::*                    LISTEN      1495/apache2
+```
