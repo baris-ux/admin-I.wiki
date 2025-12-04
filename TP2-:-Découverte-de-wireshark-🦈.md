@@ -1,5 +1,7 @@
 # TP2 : Découverte de Wireshark
 
+Ce tp vous permettra de prendre en main l'outil wireshark, un outil qui permet de capturer du traffic réseau dans le cadre du tp d'admin I. 
+
 ## 1 set-up de base
 
 <img width="1838" height="972" alt="image" src="https://github.com/user-attachments/assets/68eadd67-30a1-45be-867a-d9530376c0ae" />
