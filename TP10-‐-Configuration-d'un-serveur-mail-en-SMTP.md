@@ -1,0 +1,1 @@
+# TP10 - Configuration d'un serveur mail en SMTP
