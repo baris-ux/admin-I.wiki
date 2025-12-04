@@ -2,6 +2,8 @@
 
 Ce tp vous permettra de prendre en main l'outil wireshark, un outil qui permet de capturer du traffic réseau dans le cadre du tp d'admin I. 
 
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/02a8e2df-3af4-42f7-b04c-247daa41c056" />
+
 ## 1 set-up de base
 
 <img width="1838" height="972" alt="image" src="https://github.com/user-attachments/assets/68eadd67-30a1-45be-867a-d9530376c0ae" />
