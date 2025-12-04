@@ -75,3 +75,25 @@ LogLevel debug
 root@www:/# apache2ctl configtest
 Syntax OK
 ```
+
+### 2.5. Découverte des directives principales et test de la configuration
+
+taper la commande suivante 
+
+```bash
+root@www:/# service apache2 start
+```
+
+si cela ne fonctionne pas regarder si d'autre d'autre service sont encore en execution avec la commande 
+
+```bash
+root@www:/# ps -A | grep apache2
+```
+
+si vous voyer d'autre service apache2 tourner vous devez les arrêter les services avec la commande 
+
+```bash
+kill numéro_service
+```
+
+
