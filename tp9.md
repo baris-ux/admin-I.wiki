@@ -1,6 +1,8 @@
 # tp9
 
- 2.1. Vérification de l’intégrité de votre labo
+## 2 Configuration minimaliste pour Apache
+
+### 2.1. Vérification de l’intégrité de votre labo
 
 Nous avons constaté que, dans certaines situations, le laboratoire GNS3 supprimait de manière impromptue certains répertoires, ce qui empêche Apache de fonctionner correctement.  Pour éviter ce cas de figure, voici la procédure qu’il vous faudra appliquer. Elle est également disponible sur Moodle.
 
@@ -34,3 +36,37 @@ root@www:/# ls /etc/apache2/sites-enabled
 000-default.conf
 root@www:/# 
 ```
+### 2.2. Mise en place de la config Apache minimaliste
+
+on commence par faire une sauvegarde du fichier de configuration actuel en tapant cette commande
+
+```bash
+cp /etc/apache2/apache2.conf /etc/apache2/apache2.conf_bck
+```
+
+Puis on supprime le contenu du apache2.conf original
+
+```bash
+root@www:/# cp /etc/apache2/apache2.conf
+```
+
+et on le remplace son contenu par ceci 
+
+```bash
+Listen 80
+ServerName www.woodytoys.lab
+
+IncludeOptional mods-enabled/*.load
+IncludeOptional mods-enabled/*.conf
+
+# These need to be set in /etc/apache2/envvars
+User ${APACHE_RUN_USER}
+Group ${APACHE_RUN_GROUP}
+
+ErrorLog /var/log/apache2/error.log
+LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\"" combined
+CustomLog /var/log/apache2/access.log combined
+LogLevel debug
+```
+
+
