@@ -1,4 +1,10 @@
-# tp9
+# tp9 configuration d'apache
+
+<img width="500" 
+height="250"
+alt="image" 
+style="border-radius: 30%;"
+src="https://github.com/user-attachments/assets/9120d4db-68f4-44c4-a825-7213c58e72e0" />
 
 ## 2 Configuration minimaliste pour Apache
 
