@@ -47,3 +47,19 @@ créez la sauvegarde du fichier ```dhcpd.conf```
 ```bash
 cp dhcpd.conf dhcpd.conf.backup
 ```
+
+créez ensuite un fichier dhcpd.conf
+
+collez ceci à l'intérieur (trouvable sur le tp 6 au point 3)
+
+```bash
+authoritative;  
+default-lease-time 7200;  
+max-lease-time 7200;  
+subnet 192.168.0.0 netmask 255.255.255.0 {  
+	option routers 192.168.0.254;  
+	option subnet-mask 255.255.255.0;  
+	range 192.168.0.10 192.168.0.100;  
+        option domain-name "woodytoys.lab";  
+}
+```
