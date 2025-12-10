@@ -94,3 +94,13 @@ root@dhcp:/etc/dhcp# ps -A | grep dhcp
 ```
 
 parfait on peut voir que notre serveur tourne !
+
+Lancez un ```netstat -nltpu``` pour vérifier si le serveur dhcpd écoute sur les bons ports
+
+```bash
+root@dhcp:/etc/dhcp# netstat -nltpu
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+udp        0      0 0.0.0.0:67              0.0.0.0:*                           619/dhcpd   
+```
+on peut constater le ```:67``` dans local address, il écoute bien sur le port dhcp
