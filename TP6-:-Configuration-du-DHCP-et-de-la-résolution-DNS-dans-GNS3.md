@@ -104,3 +104,4 @@ Proto Recv-Q Send-Q Local Address           Foreign Address         State       
 udp        0      0 0.0.0.0:67              0.0.0.0:*                           619/dhcpd   
 ```
 on peut constater le ```:67``` dans local address, il écoute bien sur le port dhcp
+
