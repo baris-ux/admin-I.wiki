@@ -50,6 +50,10 @@ cp dhcpd.conf dhcpd.conf.backup
 
 créez ensuite un fichier dhcpd.conf
 
+```bash
+nano dhcpd.conf
+```
+
 collez ceci à l'intérieur (trouvable sur le tp 6 au point 3)
 
 ```bash
