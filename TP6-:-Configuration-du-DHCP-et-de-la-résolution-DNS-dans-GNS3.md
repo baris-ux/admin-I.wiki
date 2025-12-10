@@ -85,3 +85,12 @@ Sending on   LPF/eth0/ba:f6:d0:35:6e:32/192.168.0.0/24
 Sending on   Socket/fallback/fallback-net
 root@dhcp:/etc/dhcp# 
 ```
+
+ensuite entrez la commande ```ps -A | grep dhcp``` pour vérifier notre serveur dhcp est bien lancé
+
+```
+root@dhcp:/etc/dhcp# ps -A | grep dhcp
+    619 ?        00:00:00 dhcpd
+```
+
+parfait on peut voir que notre serveur tourne !
