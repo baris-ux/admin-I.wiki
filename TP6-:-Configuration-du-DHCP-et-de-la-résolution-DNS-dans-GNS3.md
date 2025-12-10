@@ -33,3 +33,5 @@ ping: www.google.com: Temporary failure in name resolution
 ```
 
 Non la résolution DNS ne fonctionne pas, on peut voir qu'aucun serveur dns n'est configuré sur le client
+
+## 3 - Configurer le serveur dhcp
