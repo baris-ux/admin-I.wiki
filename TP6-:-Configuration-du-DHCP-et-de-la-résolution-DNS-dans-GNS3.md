@@ -35,3 +35,15 @@ ping: www.google.com: Temporary failure in name resolution
 Non la résolution DNS ne fonctionne pas, on peut voir qu'aucun serveur dns n'est configuré sur le client
 
 ## 3 - Configurer le serveur dhcp
+
+on doit d'abord se rendre sur la machine dhcp et rendez-vous dans le repertoire dhcp 
+
+```bash
+cd /etc/dhcp
+```
+
+créez la sauvegarde du fichier ```dhcpd.conf```
+
+```bash
+cp dhcpd.conf dhcpd.conf.backup
+```
