@@ -18,4 +18,18 @@ eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 ```
 
+```bash
+root@direction:/# ping 1.1.1.1
+ping: connect: Network is unreachable
+```
+
+Non, les postes clients n'ont pas d'adresse IP et, par conséquent, le ping vers Internet ne peut pas fonctionner.
+
 2. Est-ce que la résolution DNS fonctionne (ex : ping www.google.com)?
+
+```bash
+root@direction:/# ping www.google.com
+ping: www.google.com: Temporary failure in name resolution
+```
+
+Non la résolution DNS ne fonctionne pas, on peut voir qu'aucun serveur dns n'est configuré sur le client
