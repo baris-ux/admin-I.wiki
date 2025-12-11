@@ -1,4 +1,4 @@
-# TP6
+# TP6 : Configuration du DHCP et de la résolution DNS dans GNS3
 
 ## 2. Démarrage et observation du réseau GNS3
 
