@@ -118,3 +118,16 @@ eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 ```
 
 Oui on peut voir que notre client à bien reçue l'adresse ip ```192.168.0.10``` en ```/24```
+
+
+```
+root@direction:/# ping 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=127 time=124 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=127 time=252 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=127 time=274 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=127 time=133 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=127 time=106 ms
+```
+
+et on peut constater que le ping vers internet fonctionne !
