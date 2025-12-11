@@ -133,3 +133,23 @@ PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
 ```
 
 et on peut constater que le ping vers internet fonctionne !
+
+
+## 4. Résolution DNS
+
+Rendez vous sur la machine résolveur puis regarder le contenu du fichier avec la commande ```cat```
+
+```bash
+root@resolver:/# cat /etc/bind/named.conf
+// This is the primary configuration file for the BIND DNS server named.
+//
+// Please read /usr/share/doc/bind9/README.Debian.gz for information on the 
+// structure of BIND configuration files in Debian, *BEFORE* you customize 
+// this configuration file.
+//
+// If you are just adding zones, please do that in /etc/bind/named.conf.local
+
+include "/etc/bind/named.conf.options";
+include "/etc/bind/named.conf.local";
+include "/etc/bind/named.conf.default-zones";
+``` 
