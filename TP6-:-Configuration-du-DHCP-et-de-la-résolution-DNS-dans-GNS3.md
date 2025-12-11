@@ -104,4 +104,17 @@ Oui nous voyons bien le dora,
 3. DHCP **R**equest
 4. DHCP **A**CK
 
+Vérifier si votre client à une adresse ip avec la commande ```ifconfig eth0``` et si il sait joindre 8.8.8.8 avec la commande ```ping```
 
+```
+root@direction:/# ifconfig eth0
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.0.10  netmask 255.255.255.0  broadcast 0.0.0.0
+        ether 86:72:0f:f4:a6:e1  txqueuelen 1000  (Ethernet)
+        RX packets 255  bytes 66082 (66.0 KB)
+        RX errors 0  dropped 10  overruns 0  frame 0
+        TX packets 190  bytes 61648 (61.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+
+Oui on peut voir que notre client à bien reçue l'adresse ip ```192.168.0.10``` en ```/24```
