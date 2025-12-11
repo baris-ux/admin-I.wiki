@@ -93,3 +93,15 @@ udp        0      0 0.0.0.0:67              0.0.0.0:*                           
 ```
 on peut constater le ```:67``` dans local address, il écoute bien sur le port dhcp
 
+Vérifiez si vous voyez l’échange DHCP DORA correspondant dans la trace Wireshark 
+
+<img width="1105" height="160" alt="image" src="https://github.com/user-attachments/assets/af6a8ace-a073-48a9-a578-aac7ff083457" />
+
+Oui nous voyons bien le dora, 
+
+1. DHCP **D**iscover
+2. DHCP **O**ffer
+3. DHCP **R**equest
+4. DHCP **A**CK
+
+
