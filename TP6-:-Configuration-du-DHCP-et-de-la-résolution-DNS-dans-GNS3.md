@@ -162,3 +162,20 @@ ensuite faite une backup de votre fichier avec la commande ```cp source destinat
 ```bash
 cp /etc/bind/named.conf /etc/bind/named.conf.backup
 ```
+
+Maintenant qu'on a une backup du fichier, faite un ```nano /etc/bind/named.conf ``` pour éditer le fichier, puis supprimez en le contenue et collez ici ceci 
+
+```
+options {
+	directory "/var/cache/bind";
+	allow-recursion {
+			192.168.0.0/24;
+			127.0.0.1/32;
+	};
+	// Configure the IPs to listen on here.
+	listen-on { any; };
+	listen-on-v6 { none; };
+	pid-file "/var/run/named/named.pid";
+	allow-transfer { none; };
+};
+```
