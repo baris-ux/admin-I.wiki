@@ -153,3 +153,12 @@ include "/etc/bind/named.conf.options";
 include "/etc/bind/named.conf.local";
 include "/etc/bind/named.conf.default-zones";
 ``` 
+
+ensuite faite une backup de votre fichier avec la commande ```cp source destination```
+
+* source = le fichier ou dossier que tu veux copier
+* destination = où tu veux mettre la copie
+
+```bash
+cp /etc/bind/named.conf /etc/bind/named.conf.backup
+```
