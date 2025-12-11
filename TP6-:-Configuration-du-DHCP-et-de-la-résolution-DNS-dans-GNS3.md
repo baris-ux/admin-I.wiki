@@ -104,6 +104,8 @@ Oui nous voyons bien le dora,
 3. DHCP **R**equest
 4. DHCP **A**CK
 
+<img width="300" height="400" alt="pngegg" src="https://github.com/user-attachments/assets/fb249615-6647-469e-a8ec-d11f7bf60711" />
+
 Vérifier si votre client à une adresse ip avec la commande ```ifconfig eth0``` et si il sait joindre 8.8.8.8 avec la commande ```ping```
 
 ```
