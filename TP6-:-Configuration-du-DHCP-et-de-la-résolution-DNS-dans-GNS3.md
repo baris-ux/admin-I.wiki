@@ -70,20 +70,8 @@ subnet 192.168.0.0 netmask 255.255.255.0 {
 
 Maintenant demarrez le serveur dhcp avec la commande suivante 
 
-```dhclient-enter-hooks.d  dhcpd.conf             dhcpd_bck.conf
-root@dhcp:/etc/dhcp# dhcpd -cf /etc/dhcp/dhcpd.conf
-Internet Systems Consortium DHCP Server 4.4.1
-Copyright 2004-2018 Internet Systems Consortium.
-All rights reserved.
-For info, please visit https://www.isc.org/software/dhcp/
-Config file: /etc/dhcp/dhcpd.conf
-Database file: /var/lib/dhcp/dhcpd.leases
-PID file: /var/run/dhcpd.pid
-Wrote 0 leases to leases file.
-Listening on LPF/eth0/ba:f6:d0:35:6e:32/192.168.0.0/24
-Sending on   LPF/eth0/ba:f6:d0:35:6e:32/192.168.0.0/24
-Sending on   Socket/fallback/fallback-net
-root@dhcp:/etc/dhcp# 
+```bash
+dhcpd -cf /etc/dhcp/dhcpd.conf
 ```
 
 ensuite entrez la commande ```ps -A | grep dhcp``` pour vérifier notre serveur dhcp est bien lancé
