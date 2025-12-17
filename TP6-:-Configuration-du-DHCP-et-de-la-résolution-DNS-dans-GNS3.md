@@ -230,7 +230,9 @@ logging {
         };
 };
 ```
-Une fois que vous avez votre named.conf complet, entrez la commande ```named-checkconf```, vous devrez avoir ceci en sortie
+Une fois que vous avez votre named.conf complet, entrez la commande ```named-checkconf```, cette commande sert à vérifier la syntaxe du fichier de configuration de Bind 
+
+vous devrez avoir ceci en sortie
 
 ```bash
 root@resolver:/# named-checkconf
