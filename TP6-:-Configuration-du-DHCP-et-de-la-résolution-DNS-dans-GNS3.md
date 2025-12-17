@@ -205,6 +205,10 @@ zone "127.in-addr.arpa" IN {
 	notify no;
 };
 ```
+Pour rappel, 
+Lorsqu’un serveur DNS reçoit une requête,
+s’il est autoritaire pour le domaine, il lit son fichier de zone. 
+Sinon, s’il est résolveur, il va interroger d’autres serveurs DNS pour obtenir la réponse.
 
 et ceci
 
