@@ -179,3 +179,29 @@ options {
 	allow-transfer { none; };
 };
 ```
+
+### Configuration des zones 
+
+
+Toujours dans le même fichier named.conf, à la fin DANS le options ajouter, votre fichier ceci (trouvable dans syllabus admin)
+
+```bash
+zone "." IN {
+    type hint;
+    file "/usr/share/dns/root.hints";
+};
+
+zone "localhost" IN {
+	type master;
+	file "db.local";
+	allow-update { none; };
+	notify no;
+};
+
+zone "127.in-addr.arpa" IN {
+	type master;
+	file "db.127";
+	allow-update { none; };
+	notify no;
+};
+```
