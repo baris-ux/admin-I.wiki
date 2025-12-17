@@ -183,7 +183,7 @@ options {
 ### Configuration des zones 
 
 
-Toujours dans le même fichier named.conf, à la fin DANS le options ajouter, votre fichier ceci (trouvable dans syllabus admin)
+Toujours dans le même fichier named.conf, à la fin ajouter ceci (trouvable dans syllabus admin)
 
 ```bash
 zone "." IN {
