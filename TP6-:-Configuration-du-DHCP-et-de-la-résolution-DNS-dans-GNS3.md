@@ -230,4 +230,12 @@ logging {
         };
 };
 ```
+Une fois que vous avez votre named.conf complet, entrez la commande ```named-checkconf```, vous devrez avoir ceci en sortie
+
+```bash
+root@resolver:/# named-checkconf
+root@resolver:/# 
+```
+
+si vous n'avez rien en sortie c'est parfait !
 
